@@ -1,0 +1,44 @@
+{
+  "pages": [
+    {
+      "name": "Product Page",
+      "url": "https://your-website.com",
+      "selectors": {
+        "title": "h1.product-title",
+        "price": ".price",
+        "addToCart": "button.add-to-cart"
+      },
+      "functionalSteps": [
+        {
+          "action": "click",
+          "selector": "button.add-to-cart"
+        },
+        {
+          "action": "waitForSelector",
+          "selector": ".cart-badge",
+          "timeout": 5000
+        }
+      ],
+      "expected": {
+        "httpStatus": 200,
+        "maxFirstByteMs": 1500,
+        "requiredSelectors": [
+          "h1.product-title",
+          ".price",
+          "button.add-to-cart"
+        ]
+      },
+      "thresholds": {
+        "lighthousePerfMin": 0.7,
+        "visualDiffMaxPct": 0.5
+      }
+    }
+  ],
+  "viewport": {
+    "width": 1366,
+    "height": 900
+  },
+  "alerts": {
+    "slackWebhookUrl": "https://hooks.slack.com/services/XXXXX/XXXXX/XXXXX"
+  }
+}

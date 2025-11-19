@@ -1,0 +1,7 @@
+
+# Playwright
+node_modules/
+output/
+baselines/
+yarn/*
+README.md

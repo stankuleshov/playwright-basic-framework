@@ -1,0 +1,32 @@
+name: playwright-basic-framework
+on:
+schedule:
+- cron: '*/30 * * * *' # every 30 minutes
+workflow_dispatch: {}
+
+
+jobs:
+run:
+runs-on: ubuntu-latest
+steps:
+- uses: actions/checkout@v4
+- uses: actions/setup-node@v4
+with:
+node-version: '20'
+- run: npm ci
+- run: npm run setup
+- name: Create config
+run: |
+cp config.example.json config.json
+# TODO: replace with your real URL, selectors, and webhook via repo secrets
+- name: Run monitor
+env:
+SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+run: npm run monitor
+- name: Upload artifacts
+uses: actions/upload-artifact@v4
+with:
+name: report-${{ github.run_id }}
+path: |
+output/**
+baselines/**
