@@ -76,6 +76,3 @@ Configure Slack alerts using either:
 * Or: `config.json → alerts.slackWebhookUrl`
 
 ---
-
-If you want, I can also generate a **sample `config.json`**, **folder structure**, or **badges** section for GitHub.
->>>>>>> 9233a76 (Initial commit)
