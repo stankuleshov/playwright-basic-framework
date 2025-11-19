@@ -1,9 +1,7 @@
-<<<<<<< HEAD
-# playwright-basic-framework
-=======
+
 # Quick Start
 
-## 0. Set the target URL
+## 1. Set the target URL
 
 Edit `config.json` and update the value of the website you want to test:
 
@@ -15,13 +13,13 @@ Edit `config.json` and update the value of the website you want to test:
 
 ---
 
-## 1. Install dependencies
+## 2. Install dependencies
 
 ```bash
 yarn
 ```
 
-## 2. Capture visual baselines
+## 3. Capture visual baselines
 
 *First run only — creates initial visual snapshots. Check results in the `output` folder.*
 
@@ -29,7 +27,7 @@ yarn
 yarn baseline
 ```
 
-## 3. Run the monitor/agent
+## 4. Run the monitor/agent
 
 *Executes uptime, functional, visual, Lighthouse, and accessibility checks. Results are stored in the `output` folder.*
 
