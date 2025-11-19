@@ -6,3 +6,4 @@ output/*
 baselines/*
 !baselines/.gitkeep
 yarn/*
+.DS_Store
